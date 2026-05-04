@@ -1,0 +1,228 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: My first collection
+meta:
+  id: wrk_d98351bd453b4ab38dabdf4254d9733f
+  created: 1777900063398
+  modified: 1777900063398
+  description: ""
+collection:
+  - url: http://localhost:8080/pedidos
+    name: Criar pedidos
+    meta:
+      id: req_aee69078f3c449a8923d0b017bd0c4d7
+      created: 1777900063463
+      modified: 1777909631271
+      isPrivate: false
+      description: ""
+      sortKey: -1777900063463
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+
+          "clienteId": 5,
+          "status": "PENDENTE",
+          "itens": [
+            {
+              "idProduto": 6,
+              "quantidade": 4,
+              "valorItem": 75
+        		}
+          ]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pedidos
+    name: Listar Pedidos
+    meta:
+      id: req_4089b5d2be654f109d7f233d895b7739
+      created: 1777902391758
+      modified: 1777908548466
+      isPrivate: false
+      description: ""
+      sortKey: -1777902391758
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pedidos/itens/6
+    name: Deletar Itens pedidos
+    meta:
+      id: req_d2100e0089ee4cf1b8a9e5216f56f2d4
+      created: 1777908551464
+      modified: 1777908885841
+      isPrivate: false
+      description: ""
+      sortKey: -1777908551464
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pedidos/6/itens
+    name: Adicionando Item
+    meta:
+      id: req_324e7be593b14649a5508f0a2e85e0fa
+      created: 1777909043515
+      modified: 1777910423953
+      isPrivate: false
+      description: ""
+      sortKey: -1777909043515
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "produtoId": 6,
+          "quantidade": 2,
+          "valorItem": 50
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pedidos/6/status
+    name: Atualizar Status
+    meta:
+      id: req_71073de5458e42798c903f1f9f69d513
+      created: 1777910551988
+      modified: 1777911110325
+      isPrivate: false
+      description: ""
+      sortKey: -1777910551988
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "status": "ABERTO"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pedidos/itens/17
+    name: Atualizar itens
+    meta:
+      id: req_a8a08ecc21e643eba5727aa8dd75cce0
+      created: 1777911113014
+      modified: 1777911431181
+      isPrivate: false
+      description: ""
+      sortKey: -1777911113014
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+          "produtoId": 6,
+          "quantidade": 5,
+          "valorItem": 80
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/pedidos/itens/17
+    name: Buscar por Id
+    meta:
+      id: req_2f0477e473f94de19625d21d12c6b370
+      created: 1777911434491
+      modified: 1777911567704
+      isPrivate: false
+      description: ""
+      sortKey: -1777911434491
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.5.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_f30818d3387584c00aca6e8d63a0aa8b26b424ba
+    created: 1777900063428
+    modified: 1777900063428
+environments:
+  name: Base Environment
+  meta:
+    id: env_f30818d3387584c00aca6e8d63a0aa8b26b424ba
+    created: 1777900063413
+    modified: 1777900063413
+    isPrivate: false
